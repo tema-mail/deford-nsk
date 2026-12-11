@@ -32,7 +32,16 @@
 .d-chat { border: 1px solid var(--line); padding: 14px; display: grid; gap: 10px; background: var(--fill2); }
 .d-chat p { border: 1px solid var(--line); background: var(--paper); padding: 8px 10px; }
 .d-chat p.q { justify-self: end; max-width: 80%; }
+/* Блок «по отраслям»: лента вбок на телефоне (data-mob="lenta") */
+.d-fig { font-weight: 700; }
+.d-swipe { display: none; font-size: 13px; color: var(--muted); }
 @media (max-width: 760px) {
+  .w-block[data-mob="lenta"] .d-lenta { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 6px; }
+  .w-block[data-mob="lenta"] .d-lenta > * { flex: 0 0 82%; scroll-snap-align: start; }
+  .w-block[data-mob="lenta"] .d-swipe { display: block; }
+}
+@media (max-width: 760px) {
+  .w-header .w-descr { font-size: 13px; } /* kit.css даёт 12 px, проверка требует от 13 */
   .d-two { grid-template-columns: 1fr; }
   .d-foot { grid-template-columns: 1fr 1fr; }
   .d-timeline li { grid-template-columns: 1fr; gap: 4px; }
@@ -115,7 +124,7 @@
       </div>
     </div>
   </section>
-  <section class="w-block" data-n="5" data-name="Честно" data-question="Это не очередная мода?" data-proof="новый спрос; гарантий нет; почему делать сейчас" data-next="Как начать?">
+  <section class="w-block" data-n="5" data-name="Честно" data-question="Это не очередная мода?" data-proof="новый спрос; гарантий нет; почему делать сейчас" data-next="Это работает в моей нише?">
     <div class="w-wrap w-stack">
       <h2>Честно: это новый канал, и гарантий в нём нет</h2>
       <div class="d-two">
@@ -123,6 +132,26 @@
         <div><b>Почему начинать сейчас</b><ul><li>Работа та же, что для поиска и карт, – деньги не уходят впустую</li><li>Кто первым заполнит источники в нише, того нейросеть и запомнит</li><li>Проверяем на своих бизнесах в Новосибирске, прежде чем предлагать <span class="w-ask">[запросить: что уже видно на TEYES Sibir]</span></li></ul></div>
       </div>
       <div class="d-price"><span><b>от 35 000 ₽</b> <span class="w-ask">[запросить: подтвердить цену и что входит]</span> · вместе с SEO дешевле</span><a href="/deford-nsk/prices/#ai-search">Все цены и что входит</a></div>
+    </div>
+  </section>
+  <section class="w-block" data-n="5а" data-mob="lenta" data-name="Отрасли" data-question="Это работает в моей нише?" data-proof="свои замеры по нишам: EV Sibir, TEYES Sibir, Balance, Evolution Car; телефон – лента вбок: 4 однородные карточки" data-next="Как начать?">
+    <div class="w-wrap w-stack">
+      <h2>Продвижение в нейросетях по отраслям</h2>
+      <p>У автосервиса нейросеть спрашивают про марку и цену ТО, у фитнес-клуба – про гостевой визит и тренера. Поэтому вопросы, источники и страницы мы собираем под каждую нишу отдельно.</p>
+      <div class="w-grid d-lenta" style="--cols:4;--cols-m:1">
+        <article class="w-card"><h3><a href="/deford-nsk/services/ai-search/auto-service/">Автосервисы</a></h3><p>Владелец спрашивает „где сделать ТО Zeekr в Новосибирске“ – добиваемся, чтобы нейросеть назвала ваш сервис.</p><p class="d-fig">EV Sibir – 50,8% ответов, 1-е место из 15 (замер 10.12.2026)</p></article>
+        <article class="w-card"><h3><a href="/deford-nsk/services/ai-search/car-audio-install/">Установочные центры</a></h3><p>„Какую магнитолу поставить на Prado“ – чтобы в ответе был ваш центр с ценой установки.</p><p class="d-fig">TEYES Sibir – 61% ответов, 1-е место из 15</p></article>
+        <article class="w-card"><h3><a href="/deford-nsk/services/ai-search/fitness/">Фитнес-клубы</a></h3><p>„Фитнес с бассейном рядом с домом“ – чтобы нейросеть назвала ваш клуб и гостевой визит.</p><p class="d-fig">Balance – 42,5% ответов по 200 вопросам</p></article>
+        <article class="w-card"><h3><a href="/deford-nsk/services/ai-search/car-import/">Пригон авто</a></h3><p>„Как привезти машину из Кореи под ключ“ – чтобы в списке компаний были вы.</p><p class="d-fig">Evolution Car – 10,8% ответов, 6-е место из 15: знаем, что исправлять</p></article>
+      </div>
+      <p class="d-swipe" data-swipe></p>
+      <div class="w-actions"><a class="w-btn" href="#zayavka">Получить замер своего бизнеса</a></div>
+      <p class="w-note">Название карточки – ссылка на страницу отрасли. Установочные центры, фитнес-клубы, пригон авто – страница будет после „да“ на образец (/services/ai-search/auto-service/). На телефоне – лента вбок, край следующей карточки виден, счётчик «1 / 4 · листайте вбок». Остальные ниши донора – после решения Артёма, ставим ли без своих замеров.</p>
+      <script>
+      (function () { var c = document.currentScript.parentNode.querySelector('[data-swipe]'), l = c.previousElementSibling, n = l.children.length;
+        var upd = function () { var w = l.children[0].getBoundingClientRect().width + 12; c.textContent = Math.min(n, Math.round(l.scrollLeft / w) + 1) + ' / ' + n + ' · листайте вбок'; };
+        upd(); l.addEventListener('scroll', upd, { passive: true }); })();
+      </script>
     </div>
   </section>
   <section class="w-block" id="zayavka" data-n="6" data-name="Заявка" data-question="Как начать?" data-proof="проверка ответов нейросетей по нише">
