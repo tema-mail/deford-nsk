@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Кейсы Дефорда: заявки, поиск и нейросети в цифрах – Новосибирск</title>
+<meta name="description" content="Кейсы рекламного агентства Дефорд из Новосибирска: сайты и SEO, продвижение в нейросетях, реклама ВКонтакте. У каждого кейса – дата замера и источник цифр.">
+<style>/*KIT*/</style>
+<style>
+/* Доп. элементы прототипа – только серые */
+.d-crumbs { font-size: 13.5px; color: var(--muted); }
+.d-crumbs a { color: var(--muted); }
+.d-lead { font-size: 18px; font-weight: 600; }
+.w-cap { font-size: 13px; color: var(--muted); }
+.d-foot { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 20px; }
+.d-foot a, .d-foot span.d-li { display: block; margin-top: 4px; }
+/* Фильтр – вкладки-чипы */
+.d-filter { display: flex; flex-wrap: wrap; gap: 8px; }
+.d-filter button { font: inherit; font-size: 15px; padding: 8px 14px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; }
+.d-filter button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.d-case { display: grid; gap: 8px; align-content: start; }
+.d-case h2 { font-size: 22px; margin: 0; }
+.d-case .d-big { font-size: 20px; font-weight: 700; }
+.d-case .d-tags { font-size: 13.5px; color: var(--muted); }
+.d-case[hidden] { display: none; }
+@media (max-width: 760px) {
+  .w-header .w-descr { font-size: 13px; } /* kit.css даёт 12 px, проверка требует от 13 */
+  .d-foot { grid-template-columns: 1fr 1fr; }
+  .d-lead { font-size: 16.5px; }
+  .d-case .d-big { font-size: 18px; }
+}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "CollectionPage", "name": "Кейсы Дефорда: заявки, поиск и нейросети в цифрах", "url": "https://deford-studio.ru/cases/", "inLanguage": "ru",
+  "publisher": {"@type": "Organization", "name": "Дефорд", "telephone": "+7 953 777-78-91"},
+  "mainEntity": {"@type": "ItemList", "itemListElement": [
+   {"@type": "ListItem", "position": 1, "name": "Кейс EV Sibir", "url": "https://deford-studio.ru/cases/ev-sibir/"}]}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://deford-studio.ru/"},
+  {"@type": "ListItem", "position": 2, "name": "Кейсы", "item": "https://deford-studio.ru/cases/"}]}
+]}
+</script>
+<!-- Виджеты страницы (модуль tema-mail/vidzhety) – включить при вёрстке, настройки в vidzhety-cases.json:
+<link rel="stylesheet" href="https://tema-mail.github.io/vidzhety/vidzhety.css">
+-->
+</head>
+<body>
+<div class="w-bar"><div class="w-wrap">
+  <b>Прототип · Дефорд Новосибирск · Кейсы · v1 11.12.2026</b>
+  <label><input type="checkbox" id="t-logic"> Логика блоков</label>
+  <label><input type="checkbox" id="t-notes"> Комментарии дизайнеру</label>
+  <label><input type="checkbox" id="t-seo"> SEO страницы</label>
+  <label><input type="checkbox" id="t-success"> После отправки</label>
+  <span>Меток «запросить»: <b id="ask-count">0</b></span>
+</div></div>
+<script type="application/json" id="w-seo">{"title": "Кейсы Дефорда: заявки, поиск и нейросети в цифрах – Новосибирск", "description": "Кейсы рекламного агентства Дефорд из Новосибирска: сайты и SEO, продвижение в нейросетях, реклама ВКонтакте. У каждого кейса – дата замера и источник цифр.", "h1": "Кейсы Дефорда: заявки, поиск и нейросети в цифрах", "zapros": "кейсы рекламного агентства Новосибирск; рядом – кейсы SEO, кейсы продвижения в нейросетях", "keys": ["кейсы рекламного агентства Новосибирск", "кейсы SEO", "кейсы продвижения в нейросетях", "кейсы рекламы ВКонтакте"], "schema": "CollectionPage + ItemList (только кейсы со своей страницей, сейчас EV Sibir) + BreadcrumbList (Главная → Кейсы). Домен – deford-studio.ru, не подтверждён", "links": ["вниз: /deford-nsk/cases/ev-sibir/ – полный кейс EV Sibir", "вниз: остальные кейсы – ссылки появятся вместе со страницами"]}</script>
+<div class="w-seo" id="w-seo-box"></div>
+<header class="w-header w-block" data-n="0" data-name="Шапка" data-question="Где я и как связаться?" data-proof="меню, телефон, Telegram, кнопка разбора">
+  <div class="w-wrap">
+    <a class="w-logo" href="/deford-nsk/" style="text-decoration:none">Дефорд</a>
+    <span class="w-descr">Рекламное агентство · Новосибирск</span>
+    <span class="w-contacts-top"><a href="tel:+79537777891">+7 953 777-78-91</a><span class="w-muted"><a href="https://t.me/Artem1Galimov">Telegram</a> · <a href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c">Макс</a></span></span>
+    <a class="w-btn ghost" href="/deford-nsk/cases/ev-sibir/#zayavka">Получить разбор</a>
+  </div>
+  <nav class="w-wrap w-nav"><a href="/deford-nsk/services/">Услуги</a><a href="/deford-nsk/cases/">Кейсы</a><a href="/deford-nsk/prices/">Цены</a><a href="/deford-nsk/about/">О нас</a><a href="/deford-nsk/contacts/">Контакты</a></nav>
+</header>
+
+<main>
+  <section class="w-block" data-n="1" data-mob="vniz" data-name="Первый экран и карточки" data-question="Есть ли у Дефорда результаты в цифрах и похожие на мой бизнес?" data-proof="у каждого кейса – дата замера и источник цифр; 4 карточки: цифра, ниша, город; фильтр по направлению; телефон – карточки одна под другой, фильтр чипами в 1–2 строки">
+    <div class="w-wrap w-stack">
+      <nav class="d-crumbs"><a href="/deford-nsk/">Главная</a> / <span>Кейсы</span></nav>
+      <h1>Кейсы Дефорда: заявки, поиск и нейросети в цифрах</h1>
+      <p class="d-lead">У каждого кейса – дата замера и источник цифр.</p>
+      <div class="d-filter" role="group" aria-label="Фильтр кейсов">
+        <button type="button" data-f="all" aria-pressed="true">Все</button>
+        <button type="button" data-f="seo" aria-pressed="false">Сайты и SEO</button>
+        <button type="button" data-f="ai" aria-pressed="false">Нейросети</button>
+        <button type="button" data-f="ads" aria-pressed="false">Реклама</button>
+      </div>
+      <div class="w-grid" style="--cols:2;--cols-m:1">
+        <article class="w-card d-case" data-tags="seo ai">
+          <h2>EV Sibir</h2>
+          <p class="d-big">15 → 616 визитов из поиска в месяц, 1 → 37 заявок</p>
+          <p>Сервис электромобилей, Новосибирск</p>
+          <p class="d-tags">Сайты и SEO · Нейросети</p>
+          <a class="w-btn" href="/deford-nsk/cases/ev-sibir/">Читать кейс EV Sibir</a>
+        </article>
+        <article class="w-card d-case" data-tags="ai seo">
+          <h2>TEYES Sibir</h2>
+          <p class="d-big">61% ответов нейросетей, 1-е место из 15; 1 268 визитов из поиска и 127 заявок за ноябрь</p>
+          <p>Установочный центр, Новосибирск</p>
+          <p class="d-tags">Нейросети · Сайты и SEO</p>
+          <p>Полный кейс <span class="w-ask">[запросить: делаем следующим?]</span></p>
+        </article>
+        <article class="w-card d-case" data-tags="ads">
+          <h2>Цветочные магазины, реклама ВКонтакте</h2>
+          <p class="d-big">209 обращений по 251 ₽</p>
+          <p class="d-tags">Реклама</p>
+          <p><span class="w-ask">[запросить: период, бюджет, разрешение Target Factory]</span></p>
+        </article>
+        <article class="w-card d-case" data-tags="ads">
+          <h2>Кейсы с deford.ru</h2>
+          <p class="d-big">173 квалифицированных лида по 1 800 ₽ за месяц</p>
+          <p class="d-tags">Реклама <span class="w-ask">[запросить: какое направление – реклама или другое]</span></p>
+          <p><span class="w-ask">[запросить: первоисточник, период, можно ли показывать]</span></p>
+        </article>
+      </div>
+      <p class="w-note">Первый экран короткий: H1, подзаголовок, сразу фильтр и карточки – на телефоне первая карточка видна в первом окне. Ссылка есть только у карточки EV Sibir. Остальные три карточки пока никуда не ведут: не кликабельны, без стрелки и без наведения – ссылка появится вместе с полным кейсом. Фильтр – вкладки-чипы; в прототипе работает на странице, при вёрстке можно оставить статичным. Цифра карточки – крупно, ниша и город – под ней. Когда у карточки будет страница – добавить её в ItemList разметки. Виджеты страницы: нижняя панель телефона «Позвонить / Написать в Telegram» (в прототипе – липкая панель), боковая панель связи на компьютере (телефон, Telegram, Макс); всплывающих окон нет – хаб, человек выбирает кейс. Подключение – закомментированный блок в head, настройки – vidzhety-cases.json при вёрстке.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="w-footer"><div class="w-wrap w-stack">
+  <div class="d-foot">
+    <div class="w-stack"><b class="w-logo" style="justify-self:start">Дефорд</b>
+      <span>Рекламное и маркетинговое агентство из Новосибирска: реклама, сайты на коде, поиск, карты, нейросети, видео и автоматизация. Работа – от 35 000 ₽.</span>
+      <a href="tel:+79537777891">+7 953 777-78-91</a><a href="https://t.me/Artem1Galimov">Telegram</a><a href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c">Макс</a>
+      <a href="https://deford.ru/">Портфолио сайтов – deford.ru</a>
+    </div>
+    <div><b>Разделы</b><a href="/deford-nsk/services/">Услуги</a><a href="/deford-nsk/cases/">Кейсы</a><a href="/deford-nsk/prices/">Цены</a><a href="/deford-nsk/about/">О нас</a><a href="/deford-nsk/reviews/">Отзывы</a><a href="/deford-nsk/contacts/">Контакты</a></div>
+    <div><b>Направления</b><a href="/deford-nsk/services/ads/">Реклама</a><a href="/deford-nsk/services/websites/">Сайты</a><a href="/deford-nsk/services/seo/">Поиск</a><a href="/deford-nsk/services/content/">Контент</a><a href="/deford-nsk/services/automation/">Автоматизация</a></div>
+    <div><b>Документы</b><a href="/deford-nsk/privacy-policy/">Политика конфиденциальности</a><span class="d-li">Реквизиты: <span class="w-ask">[запросить: реквизиты]</span></span></div>
+  </div>
+  <p class="w-note">Подвал общий для всех страниц, без H2.</p>
+</div></footer>
+
+<div class="w-sticky"><a class="w-btn" href="tel:+79537777891">Позвонить</a><a class="w-btn ghost" href="https://t.me/Artem1Galimov">Написать в Telegram</a></div>
+
+<!-- Виджеты страницы – включить при вёрстке:
+<div data-vidzhety data-src="vidzhety-cases.json"></div>
+<script src="https://tema-mail.github.io/vidzhety/vidzhety.js"></script>
+-->
+<script>
+document.querySelectorAll('.w-block').forEach(function (b) {
+  var d = b.dataset, el = document.createElement('div');
+  el.className = 'w-logic';
+  el.innerHTML = '<b>Блок ' + (d.n || '?') + ' · ' + (d.name || '') + (d.mob ? ' · телефон: ' + d.mob : '') + '</b><br>Вопрос клиента: ' + (d.question || '–') + '<br>Опора: ' + (d.proof || '–') + (d.next ? '<br>Дальше спросит: ' + d.next : '');
+  if (b.tagName === 'HEADER') b.prepend(el); else (b.querySelector('.w-wrap') || b).prepend(el);
+});
+['logic', 'notes', 'seo', 'success'].forEach(function (k) {
+  document.getElementById('t-' + k).addEventListener('change', function (e) { document.body.classList.toggle('show-' + k, e.target.checked); });
+});
+(function () {
+  var src = document.getElementById('w-seo'), box = document.getElementById('w-seo-box');
+  if (!src || !box) return;
+  var d = JSON.parse(src.textContent), esc = function (t) { return String(t).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); };
+  var len = function (t, max) { return ' <span class="' + (t.length > max ? 'bad' : '') + '">(' + t.length + ' / ' + max + ')</span>'; };
+  var heads = [].map.call(document.querySelectorAll('main h1, main h2'), function (h) { return '<li>' + h.tagName + ' – ' + esc(h.textContent.replace(/\s+/g, ' ').trim()) + '</li>'; }).join('');
+  var alts = [].map.call(document.querySelectorAll('[data-alt]'), function (m) { return '<li>' + esc(m.dataset.alt) + '</li>'; }).join('');
+  var ld = [].map.call(document.querySelectorAll('script[type="application/ld+json"]'), function (s) { try { var j = JSON.parse(s.textContent); return (j['@graph'] || [j]).map(function (x) { return x['@type']; }).join(' + '); } catch (e) { return 'ошибка JSON-LD: ' + e.message; } }).join('; ');
+  box.innerHTML = '<table><tr><td>title</td><td>' + esc(d.title) + len(d.title, 65) + '</td></tr><tr><td>description</td><td>' + esc(d.description) + len(d.description, 160) +
+    '</td></tr><tr><td>запрос</td><td>' + esc(d.zapros || '–') + '</td></tr><tr><td>заголовки</td><td><ul>' + heads + '</ul></td></tr><tr><td>alt</td><td><ul>' + (alts || '<li>–</li>') +
+    '</ul></td></tr><tr><td>разметка</td><td>' + esc(d.schema || '–') + '<br>В странице: ' + esc(ld || 'нет') + '</td></tr><tr><td>ссылки</td><td><ul>' + (d.links || []).map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul></td></tr></table>';
+})();
+document.getElementById('ask-count').textContent = document.querySelectorAll('.w-ask').length;
+document.querySelectorAll('form').forEach(function (f) {
+  var a = f.querySelector('[data-agree]'), btn = f.querySelector('button[type="submit"], button:not([type])');
+  if (a && btn) a.addEventListener('change', function () { btn.disabled = !a.checked; });
+});
+// Лента вбок на телефоне: счётчик «1 / N · листайте вбок»
+document.querySelectorAll('[data-swipe]').forEach(function (c) {
+  var l = c.previousElementSibling, n = l ? l.children.length : 0;
+  var upd = function () { var w = l.children[0] ? l.children[0].getBoundingClientRect().width + 12 : 1; c.textContent = Math.min(n, Math.round(l.scrollLeft / w) + 1) + ' / ' + n + ' · листайте вбок'; };
+  upd(); l.addEventListener('scroll', upd, { passive: true });
+});
+// Маска телефона +7 (___) ___-__-__
+document.querySelectorAll('input[data-mask]').forEach(function (inp) {
+  inp.addEventListener('input', function () {
+    var d = inp.value.replace(/\D/g, '');
+    if (d[0] === '8' || d[0] === '7') d = d.slice(1);
+    d = d.slice(0, 10);
+    var r = '+7';
+    if (d.length) r += ' (' + d.slice(0, 3);
+    if (d.length >= 3) r += ') ' + d.slice(3, 6);
+    if (d.length >= 6) r += '-' + d.slice(6, 8);
+    if (d.length >= 8) r += '-' + d.slice(8, 10);
+    inp.value = d.length ? r : '';
+  });
+});
+</script>
+<script>
+document.querySelectorAll('.d-filter button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var f = b.dataset.f;
+    document.querySelectorAll('.d-filter button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    document.querySelectorAll('.d-case').forEach(function (c) { c.hidden = f !== 'all' && c.dataset.tags.split(' ').indexOf(f) < 0; });
+  });
+});
+</script>
+</body>
+</html>
