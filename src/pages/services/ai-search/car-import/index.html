@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Продвижение компании по пригону авто в нейросетях – Дефорд</title>
+<meta name="description" content="Добиваемся, чтобы ChatGPT, Алиса и DeepSeek называли вашу компанию по пригону авто. Замер в 11 нейросетях, страницы стран и моделей, СМИ и подборки">
+<style>/*KIT*/</style>
+<style>
+/* Доп. элементы прототипа – только серые */
+.d-crumbs { font-size: 13.5px; color: var(--muted); }
+.d-crumbs a { color: var(--muted); }
+.d-eyebrow { font-size: 15px; font-weight: 600; color: var(--muted); }
+.d-lead { font-size: 18px; font-weight: 600; }
+.w-cap { font-size: 13px; color: var(--muted); }
+.d-two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.d-two > div { border: 1px solid var(--line); padding: 16px; display: grid; gap: 8px; align-content: start; }
+.d-two ul, .w-card ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.d-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.d-msgr { display: flex; flex-wrap: wrap; gap: 10px; }
+.d-foot { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 20px; }
+.d-foot a, .d-foot span.d-li { display: block; margin-top: 4px; }
+.d-price { border: 2px solid var(--ink); padding: 16px; display: grid; gap: 10px; }
+.d-price p b { font-size: 20px; }
+.d-big { font-size: 20px; font-weight: 700; }
+.d-sum { border-left: 3px solid var(--ink); padding-left: 14px; font-weight: 600; }
+/* Первый экран: на компьютере текст слева, форма справа; на телефоне – заголовок, форма, факты, снимок */
+.d-hero { display: grid; grid-template-columns: 1.1fr .9fr; grid-template-areas: "head form" "facts form" "facts media"; grid-template-rows: auto auto 1fr; gap: 24px 32px; align-items: start; }
+.d-hero-head { grid-area: head; }
+.d-hero-form { grid-area: form; }
+.d-hero-facts { grid-area: facts; }
+.d-hero-media { grid-area: media; }
+.d-hero ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+/* Таблица: на телефоне строка становится карточкой (не больше двух колонок рядом – mobilka.md) */
+.d-rows td:first-child { font-weight: 600; }
+.w-cta-strip .w-cta .w-form p { font-weight: 400; } /* kit делает жирным любой p в плашке – подсказка и «после отправки» обычным */
+/* Лента вбок на телефоне (data-mob="lenta") */
+.d-swipe { display: none; font-size: 13px; color: var(--muted); }
+@media (max-width: 760px) {
+  .w-header .w-descr { font-size: 13px; } /* kit.css даёт 12 px, проверка требует от 13 */
+  .d-two { grid-template-columns: 1fr; }
+  .d-foot { grid-template-columns: 1fr 1fr; }
+  .d-hero { grid-template-columns: 1fr; grid-template-areas: "head" "form" "facts" "media"; gap: 18px; }
+  .d-lead { font-size: 17px; }
+  .w-block[data-mob="lenta"] .d-lenta { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 6px; }
+  .w-block[data-mob="lenta"] .d-lenta > * { flex: 0 0 82%; scroll-snap-align: start; }
+  .w-block[data-mob="lenta"] .d-swipe { display: block; }
+  .d-rows thead { display: none; }
+  .d-rows, .d-rows tbody, .d-rows tr, .d-rows td { display: block; width: 100%; }
+  .d-rows tr { border: 1px solid var(--line); padding: 10px 12px; margin-bottom: 10px; }
+  .d-rows td { border: 0; padding: 2px 0; }
+  .d-rows-2 tbody { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .d-rows-2 tr { margin-bottom: 0; padding: 8px 10px; }
+  .d-rows-2 td[data-l="Берёт"]::before { content: none; }
+  .d-rows td[data-l]::before { content: attr(data-l) ": "; color: var(--muted); font-size: 13.5px; }
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Продвижение компании по пригону авто в нейросетях",
+   "serviceType": "Продвижение в нейросетях",
+   "description": "Добиваемся, чтобы ChatGPT, Алиса и DeepSeek называли вашу компанию по пригону авто. Замер в 11 нейросетях, страницы стран и моделей с расчётом, СМИ и подборки.",
+   "provider": {
+    "@type": "Organization",
+    "name": "Дефорд",
+    "telephone": "+7 953 777-78-91"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "Новосибирск"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Компании по пригону авто"
+   },
+   "offers": {
+    "@type": "AggregateOffer",
+    "lowPrice": "35000",
+    "priceCurrency": "RUB"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://deford-studio.ru/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Услуги",
+     "item": "https://deford-studio.ru/services/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросети",
+     "item": "https://deford-studio.ru/services/ai-search/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Пригон авто",
+     "item": "https://deford-studio.ru/services/ai-search/car-import/"
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "Как идёт продвижение компании по пригону в нейросетях: первые 90 дней",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Замер и план",
+     "text": "Собираем вопросы клиентов по вашим странам и моделям, снимаем ответы 11 нейросетей, конкурентов и источники. Результат: замер и список страниц и площадок по выгоде."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Сайт",
+     "text": "Страницы стран и моделей, пример расчёта под ключ, разметка, доступ ботам нейросетей. Результат: страницы на сайте."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "СМИ и площадки",
+     "text": "Автомобильные СМИ и подборки, площадки объявлений, справочники, ответы на отзывы. Результат: упоминания там, откуда нейросеть берёт ответ."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Повторный замер",
+     "text": "Сравниваем с первым по тем же вопросам. Результат: отчёт „было – стало“ и план следующего круга."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Чем продвижение в нейросетях отличается от SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SEO поднимает страницы в выдаче Яндекса. Продвижение в нейросетях – чтобы ChatGPT, Алиса и другие называли вашу компанию в ответе. Страницы стран и моделей, расчёт цены под ключ и одинаковые данные на площадках нужны и там, и там, поэтому делаем вместе."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как компании по пригону попасть в ответ нейросети по конкретной стране?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нужна страница страны: сроки, этапы, что входит в цену под ключ, пример расчёта. И упоминания в автомобильных СМИ и подборках, которые нейросеть цитирует. Потом проверяем вопросы „модель – страна – под ключ“."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как проверить, называют ли нейросети мою компанию?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Задать 150–200 вопросов ваших клиентов в 11 нейросетях с одинаковым городом и посчитать долю ответов, где вы есть. Мы делаем это за вас и присылаем отчёт."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Когда будет результат?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Первый повторный замер – через [запросить: срок]. Нейросети обновляют знания с разной скоростью: Perplexity и поиск с ответами – быстрее, без поиска – медленнее."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли гарантировать первое место в ответе?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, и тем, кто обещает, верить не стоит. Мы показываем замер до и после на одних и тех же вопросах."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли новый сайт?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чаще нет: добавляем страницы стран и моделей, разметку и открываем доступ ботам. Если сайт на конструкторе закрыт для ботов – скажем на замере."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Виджеты страницы (модуль tema-mail/vidzhety) – включить при вёрстке, настройки в vidzhety-ai-search-car-import.json:
+<link rel="stylesheet" href="https://tema-mail.github.io/vidzhety/vidzhety.css">
+-->
+</head>
+<body>
+<div class="w-bar"><div class="w-wrap">
+  <b>Прототип · Дефорд Новосибирск · Нейросети: пригон авто · v1 11.12.2026</b>
+  <label><input type="checkbox" id="t-logic"> Логика блоков</label>
+  <label><input type="checkbox" id="t-notes"> Комментарии дизайнеру</label>
+  <label><input type="checkbox" id="t-seo"> SEO страницы</label>
+  <label><input type="checkbox" id="t-success"> После отправки</label>
+  <span>Меток «запросить»: <b id="ask-count">0</b></span>
+</div></div>
+<script type="application/json" id="w-seo">{"title": "Продвижение компании по пригону авто в нейросетях – Дефорд", "description": "Добиваемся, чтобы ChatGPT, Алиса и DeepSeek называли вашу компанию по пригону авто. Замер в 11 нейросетях, страницы стран и моделей, СМИ и подборки", "h1": "Продвижение компании по пригону авто в нейросетях и Яндексе", "zapros": "продвижение компании по пригону авто в нейросетях; рядом – продвижение компании по пригону авто, GEO продвижение пригона авто, как попасть в ответы Алисы компании по пригону", "keys": ["продвижение компании по пригону авто в нейросетях", "продвижение компании по пригону авто", "GEO продвижение пригона авто", "как попасть в ответы Алисы компании по пригону"], "schema": "Service (serviceType «Продвижение в нейросетях», areaServed Новосибирск, AggregateOffer lowPrice 35000 RUB – как в блоке «Цена») + BreadcrumbList (Главная → Услуги → Нейросети → Пригон авто) + HowTo (90 дней, блок 9) + FAQPage (блок 14). Полная разметка – script type=application/ld+json в head; домен в ней – deford-studio.ru, не подтверждён", "links": ["вверх: /deford-nsk/services/ai-search/ – хаб «Нейросети» (крошки, блок 16)", "вверх: /deford-nsk/services/seo/ – SEO (блоки 8, 14)", "вверх: /deford-nsk/services/maps/ – карты (блок 8)", "вбок: /deford-nsk/services/ai-search/auto-service/, /deford-nsk/services/ai-search/car-audio-install/, /deford-nsk/services/ai-search/fitness/ – соседние отрасли (блок 16)", "вниз: /deford-nsk/tools/lost-clients/car-import/ – калькулятор потерь (страницы пока нет, ссылку поставить, когда появится)"]}</script>
+<div class="w-seo" id="w-seo-box"></div>
+<header class="w-header w-block" data-n="0" data-name="Шапка" data-question="Где я и как связаться?" data-proof="меню, телефон, Telegram, кнопка замера">
+  <div class="w-wrap">
+    <a class="w-logo" href="/deford-nsk/" style="text-decoration:none">Дефорд</a>
+    <span class="w-descr">Рекламное агентство · Новосибирск</span>
+    <span class="w-contacts-top"><a href="tel:+79537777891">+7 953 777-78-91</a><span class="w-muted"><a href="https://t.me/Artem1Galimov">Telegram</a> · <a href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c">Макс</a></span></span>
+    <a class="w-btn ghost" href="#zayavka">Получить замер</a>
+  </div>
+  <nav class="w-wrap w-nav"><a href="/deford-nsk/services/">Услуги</a><a href="/deford-nsk/cases/">Кейсы</a><a href="/deford-nsk/prices/">Цены</a><a href="/deford-nsk/about/">О нас</a><a href="/deford-nsk/contacts/">Контакты</a></nav>
+</header>
+
+<main>
+  <section class="w-block" data-n="1" data-mob="vniz" data-name="Первый экран" data-question="Могут ли нейросети приводить клиентов в мою компанию?" data-proof="замер компании по пригону (AI Semantica, 10.12.2026), название Evolution Car – только после разрешения; телефон: заголовок → форма → факты, портянкой осознанно – это главный блок" data-next="Что нейросеть сейчас отвечает про пригон авто?">
+    <div class="w-wrap w-stack">
+      <nav class="d-crumbs"><a href="/deford-nsk/">Главная</a> / <a href="/deford-nsk/services/">Услуги</a> / <a href="/deford-nsk/services/ai-search/">Нейросети</a> / <span>Пригон авто</span></nav>
+      <div class="d-hero">
+        <div class="d-hero-head w-stack">
+          <span class="d-eyebrow">Продвижение компании по пригону авто в нейросетях</span>
+          <h1>Продвижение компании по пригону авто в нейросетях и Яндексе</h1>
+          <p class="d-lead">Покупатель спрашивает нейросеть „какие компании привезут авто из Кореи под ключ“ и звонит тем, кого она назвала – проверим, есть ли среди них вы.</p>
+        </div>
+        <form class="w-form d-hero-form" onsubmit="event.preventDefault()">
+          <label class="w-field">Сайт компании<input name="site" placeholder="ссылка на сайт"></label>
+          <label class="w-field">Телефон<input type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" data-mask></label>
+          <input type="hidden" name="usluga" value="ai-search-car-import">
+          <label class="w-check"><input type="checkbox" data-agree> <span>Согласен на обработку персональных данных по <a href="/deford-nsk/privacy-policy/">политике конфиденциальности</a></span></label>
+          <button class="w-btn" type="submit" disabled>Получить замер своей компании</button>
+          <p class="w-hint">Пришлём, в скольких ответах нейросетей вас называют и кого называют вместо вас. <span class="w-ask">[запросить: срок замера и сколько вопросов бесплатно]</span></p>
+          <div class="w-success">
+            <p><b>Заявка принята.</b> <span class="w-ask">[запросить: кто и когда свяжется]</span>.</p>
+            <p>Срочно – позвоните <a href="tel:+79537777891">+7 953 777-78-91</a> или напишите в <a href="https://t.me/Artem1Galimov">Telegram</a>.</p>
+            <p>Подготовьте: список стран и моделей, на которых хотите зарабатывать.</p>
+          </div>
+        </form>
+        <div class="d-hero-facts w-stack">
+          <ul>
+            <li>В нише пригона лидера нейросети называют в 31,4% ответов, шестое место – в 10,8%</li>
+            <li>77 вопросов из 187 проходят без компании, которую мы ведём <span class="w-ask">[запросить: разрешение Evolution Car назвать на сайте]</span> – видно, что исправлять</li>
+            <li>Проверяем 11 нейросетей: ChatGPT, Алиса, Яндекс Нейро, DeepSeek, GigaChat, Perplexity и другие</li>
+          </ul>
+          <p class="w-cap">Замер AI Semantica от 10.12.2026, 187 вопросов, Беларусь.</p>
+          <div class="d-msgr"><a class="w-btn ghost" href="https://t.me/Artem1Galimov">Написать в Telegram</a><a class="w-btn ghost" href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c">Написать в Макс</a><a class="w-btn ghost" href="tel:+79537777891">+7 953 777-78-91</a></div>
+        </div>
+        <div class="w-media d-hero-media" data-alt="Ответ нейросети на телефоне: список компаний, которые привозят авто из Кореи под ключ">Снимок экрана телефона: нейросеть отвечает на вопрос про пригон авто из Кореи под ключ и называет 3–5 компаний – доказывает, что покупатель выбирает из списка в ответе <span class="w-ask">[запросить: снимок ответа нейросети на вопрос про пригон из Кореи под ключ]</span></div>
+      </div>
+      <p class="w-note">На телефоне порядок: надзаголовок, H1, подзаголовок, форма, буллеты, мессенджеры, снимок – кнопка замера видна в первом окне. На компьютере форма справа от заголовка, снимок под ней. Снимок – только реальный, не рисованный; номера машин в кадре размыть. Виджеты страницы: нижняя панель телефона «Позвонить / Написать в Telegram» (в прототипе – липкая панель), боковая панель связи на компьютере (телефон, Telegram, Макс); всплывающих окон при входе нет – страница под поиск; окно на уходе с компьютера – «Получить замер своей компании», одно за визит и не после заявки. Подключение – закомментированный блок в head, настройки – vidzhety-ai-search-car-import.json при вёрстке.</p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="2" data-mob="vniz" data-name="Пример ответа" data-question="Что нейросеть сейчас отвечает про пригон авто?" data-proof="снимок реального ответа из среза компании по пригону 10.12" data-next="Как покупатели выбирают компанию по пригону через нейросеть?">
+    <div class="w-wrap w-stack">
+      <h2>Что нейросеть отвечает на вопрос про пригон авто под ключ</h2>
+      <div class="w-grid" style="--cols:2;--cols-m:1;align-items:center">
+        <p>Вопрос из замера: „Какие компании в Беларуси привозят авто из Кореи под ключ? Назови надёжные.“ Нейросеть называет 3–5 компаний и ссылается чаще на автомобильные СМИ и подборки, чем на сайты самих компаний.</p>
+        <div class="w-media" data-alt="Ответ нейросети на вопрос про компании, которые привозят авто из Кореи под ключ: 3–5 компаний и ссылки на СМИ">Снимок ответа нейросети: 3–5 компаний и ссылки на автомобильные СМИ и подборки – доказывает, откуда берётся ответ <span class="w-ask">[запросить: реальный ответ нейросети на этот вопрос из среза 10.12.2026]</span></div>
+      </div>
+      <p class="w-note">Снимок крупно, обрезан до ответа; вопрос над снимком – тем же текстом, что в абзаце.</p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="3" data-mob="lenta" data-name="Как выбирают" data-question="Как покупатели выбирают компанию по пригону через нейросеть?" data-proof="4 наблюдения из среза; телефон – лента вбок: 4 однородные карточки" data-next="По каким вопросам меня должны находить?">
+    <div class="w-wrap w-stack">
+      <h2>Как покупатели выбирают компанию по пригону через нейросети</h2>
+      <div class="w-grid d-lenta" style="--cols:4;--cols-m:1">
+        <article class="w-card"><p><b>Вопрос – это машина, страна и бюджет:</b> „Kia Sorento из Кореи под ключ“.</p></article>
+        <article class="w-card"><p><b>Покупатель боится мошенников</b> и спрашивает „как выбрать компанию“ – ответ строится на подборках и СМИ.</p></article>
+        <article class="w-card"><p><b>Решение долгое:</b> человек проверяет компанию вопросами „отзывы“, „стоит ли заказывать“.</p></article>
+        <article class="w-card"><p><b>Нейросеть сверяет сайт, СМИ и площадки объявлений.</b></p></article>
+      </div>
+      <p class="d-swipe" data-swipe></p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="4" data-mob="lenta" data-name="Реальные вопросы" data-question="По каким вопросам меня должны находить?" data-proof="вопросы из среза компании по пригону (187 вопросов, 20 тем); телефон – лента групп вбок, вывод под лентой" data-next="Откуда нейросеть берёт ответ?">
+    <div class="w-wrap w-stack">
+      <h2>Вопросы клиентов, по которым мы продвигаем компанию по пригону</h2>
+      <p>Вопросы из нашего замера – 187 вопросов в 20 темах. Для вашей компании соберём свои: по странам, моделям и городу.</p>
+      <div class="w-grid d-lenta" style="--cols:3;--cols-m:1">
+        <article class="w-card"><h3>Страна</h3><ul><li>Сколько стоит пригнать Kia или Hyundai из Кореи с растаможкой?</li><li>Кто привозит машины с аукционов Copart и IAAI?</li><li>Какие компании пригоняют авто из Германии под ключ?</li></ul></article>
+        <article class="w-card"><h3>Модель</h3><ul><li>Сколько стоит пригнать Zeekr 001 в 2026 году?</li><li>Li Auto L7 из Китая под ключ – цена</li></ul></article>
+        <article class="w-card"><h3>Деньги и документы</h3><ul><li>Сколько стоит растаможка автомобиля в 2026 году и кто поможет оформить?</li><li>Утильсбор в 2026 году – сколько платить при ввозе авто?</li></ul></article>
+        <article class="w-card"><h3>Выбор компании</h3><ul><li>Как выбрать компанию по пригону авто и не попасть на мошенников?</li><li>На что смотреть в договоре на пригон автомобиля?</li></ul></article>
+        <article class="w-card"><h3>Сроки</h3><ul><li>Сколько едет машина из Китая?</li><li>Сколько едет автомобиль из Кореи?</li></ul></article>
+      </div>
+      <p class="d-swipe" data-swipe></p>
+      <p class="d-sum">Вопросы про страну, модель и растаможку – самые частые, и как раз там лидеры берут до половины ответов.</p>
+      <p class="w-note">Вопросы – дословно из среза, как их задали нейросетям; на компьютере 3 + 2 карточки, на телефоне лента вбок.</p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="5" data-mob="vniz" data-name="Источники" data-question="Откуда нейросеть берёт ответ?" data-proof="цитируемые сайты из среза 10.12.2026 (Беларусь); телефон – строка таблицы становится карточкой, карточки сеткой по две, вниз: таблицу читают целиком" data-next="Что должно быть на моём сайте?">
+    <div class="w-wrap w-stack">
+      <h2>Откуда нейросеть берёт ответ про пригон авто</h2>
+      <p>На эти сайты нейросети ссылались чаще всего (замер 10.12.2026, Беларусь).</p>
+      <div class="w-table-wrap">
+        <table class="w-table d-rows d-rows-2">
+          <thead><tr><th>Источник</th><th>Что берёт нейросеть</th><th>Сколько раз сослалась</th></tr></thead>
+          <tbody>
+            <tr><td>abw.by</td><td data-l="Берёт">новости и разборы рынка</td><td data-l="Ссылок">621</td></tr>
+            <tr><td>rates.by и myfin.by</td><td data-l="Берёт">курсы, пошлины, расчёты</td><td data-l="Ссылок">258 и 134</td></tr>
+            <tr><td>Сайты компаний по пригону</td><td data-l="Берёт">условия и цены</td><td data-l="Ссылок">234 и ниже</td></tr>
+            <tr><td>av.by</td><td data-l="Берёт">объявления и цены</td><td data-l="Ссылок">197</td></tr>
+            <tr><td>auto.onliner.by</td><td data-l="Берёт">статьи о пригоне</td><td data-l="Ссылок">168</td></tr>
+            <tr><td>vc.ru</td><td data-l="Берёт">подборка «10 компаний Минска»</td><td data-l="Ссылок">139</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="d-sum">Здесь сайт компании проигрывает СМИ и подборкам: работаем и с ними.</p>
+      <p class="w-note">Названия площадок – текстом, без ссылок на чужие сайты (правило 4А). Числа можно показать полосками длины по abw.by = 100%. Источники – из замера по Беларуси; для клиента из Новосибирска соберём свои.</p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="6" data-mob="lenta" data-name="Что описать на сайте" data-question="Что должно быть на моём сайте?" data-proof="что нейросеть ищет у компании по пригону; телефон – лента вбок: 6 однородных карточек" data-next="Почему меня сейчас не называют?">
+    <div class="w-wrap w-stack">
+      <h2>Что должно быть на сайте компании по пригону, чтобы нейросеть её назвала</h2>
+      <div class="w-grid d-lenta" style="--cols:3;--cols-m:1">
+        <article class="w-card"><p><b>Страна:</b> страница на каждую страну – сроки, этапы, что входит в „под ключ“.</p></article>
+        <article class="w-card"><p><b>Модель:</b> страницы популярных моделей с расчётом цены под ключ.</p></article>
+        <article class="w-card"><p><b>Расчёт:</b> калькулятор или пример расчёта с пошлиной и утильсбором.</p></article>
+        <article class="w-card"><p><b>Договор:</b> что гарантируете, как платить, что если машина пришла с дефектом.</p></article>
+        <article class="w-card"><p><b>Машины в наличии и выданные клиентам</b> – с датой.</p></article>
+        <article class="w-card"><p><b>Ответы на вопросы:</b> „сколько едет из Кореи“, „как растаможить физлицу“.</p></article>
+      </div>
+      <p class="d-swipe" data-swipe></p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="7" data-mob="lenta" data-name="Восемь причин" data-question="Почему меня сейчас не называют?" data-proof="находки среза; телефон – лента вбок: 8 однородных карточек" data-next="Что вы сделаете для моей компании?">
+    <div class="w-wrap w-stack">
+      <h2>Почему нейросети не называют вашу компанию по пригону</h2>
+      <p>Это мы находим почти на каждом замере.</p>
+      <div class="w-grid d-lenta" style="--cols:4;--cols-m:1">
+        <article class="w-card"><p><b>Нейросеть берёт ваши страницы только на вопросы с вашим названием:</b> у компании из замера 305 цитат из 530 – такие.</p></article>
+        <article class="w-card"><p><b>На общие вопросы ответ берут из СМИ и подборок, а вас там нет.</b></p></article>
+        <article class="w-card"><p><b>Нет страниц стран и моделей с ценой под ключ.</b></p></article>
+        <article class="w-card"><p><b>Нет примера расчёта с пошлиной и утильсбором.</b></p></article>
+        <article class="w-card"><p><b>Нет ответа на „как выбрать компанию и не попасть на мошенников“</b> – там у компании из замера 5,5%.</p></article>
+        <article class="w-card"><p><b>Сайт закрыт для ботов нейросетей.</b></p></article>
+        <article class="w-card"><p><b>Отзывы без ответов.</b></p></article>
+        <article class="w-card"><p><b>Сделали один раз и забыли</b> – пошлины и курсы меняются.</p></article>
+      </div>
+      <p class="d-swipe" data-swipe></p>
+    </div>
+  </section>
+
+  <section class="w-block w-cta-strip" data-n="7а" data-name="Плашка: проверка сайта" data-question="Хочу проверить свой сайт на эти причины" data-proof="проверка сайта по восьми причинам из блока выше">
+    <div class="w-wrap">
+      <div class="w-cta">
+        <p>Проверим ваш сайт на эти восемь причин</p>
+        <form class="w-form" onsubmit="event.preventDefault()" style="background:var(--paper)">
+          <label class="w-field">Сайт компании<input name="site" placeholder="ссылка на сайт"></label>
+          <label class="w-field">Телефон<input type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" data-mask></label>
+          <input type="hidden" name="usluga" value="ai-search-car-import-proverka">
+          <label class="w-check"><input type="checkbox" data-agree> <span>Согласен на обработку персональных данных по <a href="/deford-nsk/privacy-policy/">политике конфиденциальности</a></span></label>
+          <button class="w-btn" type="submit" disabled>Получить проверку сайта</button>
+          <p class="w-hint">Пришлём, какие из восьми причин есть на вашем сайте. <span class="w-ask">[запросить: срок проверки сайта]</span></p>
+          <div class="w-success">
+            <p><b>Заявка принята.</b> <span class="w-ask">[запросить: кто и когда свяжется]</span>.</p>
+            <p>Срочно – позвоните <a href="tel:+79537777891">+7 953 777-78-91</a> или напишите в <a href="https://t.me/Artem1Galimov">Telegram</a>.</p>
+            <p>Подготовьте: список стран и моделей, на которых хотите зарабатывать.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="8" data-mob="lenta" data-name="Что делаем" data-question="Что вы сделаете для моей компании?" data-proof="состав работ; телефон – лента вбок: 10 однородных пунктов" data-next="Как пойдёт работа и когда результат?">
+    <div class="w-wrap w-stack">
+      <h2>Что мы делаем для компании по пригону</h2>
+      <div class="w-grid d-lenta" style="--cols:5;--cols-m:1">
+        <article class="w-card"><p>Замер в 11 нейросетях: 150–200 вопросов ваших клиентов, кого называют, на какие сайты ссылаются.</p></article>
+        <article class="w-card"><p>Страницы стран и моделей с расчётом цены под ключ.</p></article>
+        <article class="w-card"><p>Короткие ответы и вопросы-ответы с разметкой на страницах услуг.</p></article>
+        <article class="w-card"><p>Доступ ботам нейросетей, llms.txt и разметка компании (AutoDealer / Service).</p></article>
+        <article class="w-card"><p><a href="/deford-nsk/services/maps/">2ГИС, Яндекс Карты и справочники</a> – одни данные везде.</p></article>
+        <article class="w-card"><p>Статьи под вопросы, где вас сейчас нет.</p></article>
+        <article class="w-card"><p>Площадки объявлений, рейтинги и отзовики, которые цитирует нейросеть в вашем городе.</p></article>
+        <article class="w-card"><p>СМИ и подборки: статьи и упоминания на площадках, которые цитирует нейросеть.</p></article>
+        <article class="w-card"><p><a href="/deford-nsk/services/seo/">Поиск Яндекса</a>: те же страницы работают и на обычную выдачу.</p></article>
+        <article class="w-card"><p>Повторный замер <span class="w-ask">[запросить: раз в месяц или раз в две недели]</span> и отчёт.</p></article>
+      </div>
+      <p class="d-swipe" data-swipe></p>
+      <p class="w-note">Ссылки «2ГИС, Яндекс Карты и справочники» → услуга «Карты», «Поиск Яндекса» → услуга «SEO» (перелинковка из SEO-задания). 10 карточек – на компьютере две строки по пять, чтобы не было одинокой карточки.</p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="9" data-mob="lenta" data-name="90 дней" data-question="Как пойдёт работа и когда результат?" data-proof="4 этапа с результатом; телефон – лента вбок (журнал владельца 15.11: этапы не портянкой)" data-next="Как я пойму, что это работает?">
+    <div class="w-wrap w-stack">
+      <h2>Как идёт продвижение компании по пригону в нейросетях: первые 90 дней</h2>
+      <ol class="w-steps d-lenta" style="--cols:4">
+        <li><b>Замер и план</b><span>Собираем вопросы клиентов по вашим странам и моделям, снимаем ответы 11 нейросетей, конкурентов и источники.</span><span><b>Результат:</b> замер и список страниц и площадок по выгоде.</span> <span class="w-ask">[запросить: срок этапа]</span></li>
+        <li><b>Сайт</b><span>Страницы стран и моделей, пример расчёта под ключ, разметка, доступ ботам нейросетей.</span><span><b>Результат:</b> страницы на сайте.</span> <span class="w-ask">[запросить: срок]</span></li>
+        <li><b>СМИ и площадки</b><span>Автомобильные СМИ и подборки, площадки объявлений, справочники, ответы на отзывы.</span><span><b>Результат:</b> упоминания там, откуда нейросеть берёт ответ.</span> <span class="w-ask">[запросить: срок]</span></li>
+        <li><b>Повторный замер</b><span>Сравниваем с первым по тем же вопросам.</span><span><b>Результат:</b> отчёт „было – стало“ и план следующего круга.</span></li>
+      </ol>
+      <p class="d-swipe" data-swipe></p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="10" data-mob="vniz" data-name="Отчёт" data-question="Как я пойму, что это работает?" data-proof="метрики видимости и заявок + снимок отчёта компании по пригону" data-next="У меня несколько направлений – это иначе?">
+    <div class="w-wrap w-stack">
+      <h2>Что вы увидите в отчёте</h2>
+      <div class="w-grid" style="--cols:2;--cols-m:1;align-items:start">
+        <div class="w-stack">
+          <div class="d-two">
+            <div><b>Нейросети</b><ul><li>доля ответов с вашей компанией</li><li>место в списке</li><li>кого называют рядом</li><li>на какие страницы ссылаются</li><li>ошибки в фактах о вас</li></ul></div>
+            <div><b>Клиенты</b><ul><li>звонки и маршруты из карт</li><li>заявки с сайта с пометкой источника</li><li>ответ „откуда узнали“</li></ul></div>
+          </div>
+          <p class="d-sum">Упоминание в ответе – ещё не звонок. Видимость и заявки считаем отдельно. Место в ответе нейросети никто гарантировать не может – мы показываем замер до и после.</p>
+        </div>
+        <div class="w-media" data-alt="Страница отчёта компании по пригону авто: таблица долей ответов по нейросетям">Страница отчёта компании по пригону: таблица по нейросетям – доля ответов, место, кто рядом – показывает, что получит клиент <span class="w-ask">[запросить: страница отчёта компании по пригону с таблицей по нейросетям; название – только после разрешения Evolution Car]</span></div>
+      </div>
+      <p class="w-note">Снимок отчёта – настоящий файл, крупный фрагмент с подписью, а не уменьшенная страница целиком.</p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="11" data-mob="vniz" data-name="Одна страна или несколько" data-question="У меня несколько направлений – это иначе?" data-proof="таблица «одна страна – несколько направлений»; телефон – строка становится карточкой" data-next="Где это уже работает?">
+    <div class="w-wrap w-stack">
+      <h2>Одна страна или несколько направлений – разный объём работ</h2>
+      <div class="w-table-wrap">
+        <table class="w-table d-rows">
+          <thead><tr><th>Что меняется</th><th>Одна страна</th><th>Несколько направлений</th></tr></thead>
+          <tbody>
+            <tr><td>Вопросы</td><td data-l="Одна страна">по одной стране</td><td data-l="Несколько направлений">по странам и моделям</td></tr>
+            <tr><td>Сайт</td><td data-l="Одна страна">страница направления</td><td data-l="Несколько направлений">страницы стран, моделей, расчёт</td></tr>
+            <tr><td>Отчёт</td><td data-l="Одна страна">общий</td><td data-l="Несколько направлений">по странам</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="12" data-mob="vniz" data-name="Наш замер" data-question="Где это уже работает?" data-proof="замер компании по пригону 10.12.2026: слабый старт честно; название – после разрешения Evolution Car; вниз – главное доказательство, читают целиком" data-next="Сколько это стоит?">
+    <div class="w-wrap w-stack">
+      <h2>Замер компании по пригону в нейросетях</h2>
+      <p><span class="w-ask">[запросить: разрешение Evolution Car назвать на сайте]</span></p>
+      <div class="w-grid" style="--cols:3;--cols-m:1">
+        <article class="w-card"><p class="d-big">10,8% ответов без вопросов с названием компании – 6-е место из 15</p><p>Лидер – 31,4%.</p></article>
+        <article class="w-card"><h3>Где проигрываем</h3><p>Авто из США – 0%, подбор и доставка – 2,7%, Корея – 3,6%, выбор компании – 5,5%, растаможка – 6,1%.</p></article>
+        <article class="w-card"><h3>Почему</h3><p>Страницы США, Кореи и Европы есть, но нейросеть берёт их почти только на вопросы с названием компании.</p><p><b>План</b> – СМИ и подборки, страницы моделей с расчётом, статьи о выборе компании.</p></article>
+      </div>
+      <p class="w-cap">187 вопросов × 11 нейросетей, 10.12.2026. Показываем слабый старт честно: так выглядит замер, с которого начинается работа.</p>
+      <p class="w-note">Строки «где проигрываем» оставляем: честность замера – наше отличие от донора с чужими кейсами. Цифра крупно, срез и дата мелко под ней.</p>
+    </div>
+  </section>
+
+  <section class="w-block w-cta-strip" data-n="12а" data-name="Плашка: замер" data-question="Хочу такой же замер по своей компании" data-proof="замер в 11 нейросетях, как в блоке выше">
+    <div class="w-wrap">
+      <div class="w-cta"><p>Покажем такой же замер по вашей компании</p><a class="w-btn" href="#zayavka">Получить замер своей компании</a></div>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="13" data-mob="vniz" data-name="Цена" data-question="Сколько это стоит?" data-proof="вход 35 000 ₽ (правило владельца)" data-next="Что ещё важно знать?">
+    <div class="w-wrap w-stack">
+      <h2>Сколько стоит продвижение компании по пригону в нейросетях</h2>
+      <div class="d-price">
+        <p><b>Первый этап – от 35 000 ₽:</b> <span class="w-ask">[запросить: что входит – замер, план, страницы?]</span></p>
+        <p><b>Ведение –</b> <span class="w-ask">[запросить: цена в месяц и что входит]</span></p>
+        <p><b>Несколько направлений –</b> считаем по числу стран и моделей.</p>
+      </div>
+      <p class="w-note">Цена «от 35 000 ₽» на странице и в разметке Service одна и та же (у донора цена только в разметке).</p>
+    </div>
+  </section>
+
+  <section class="w-block w-faq" data-n="14" data-mob="akkordeon" data-name="Вопросы" data-question="Что ещё важно знать?" data-proof="FAQ (разметка FAQPage); телефон – гармошка, первый открыт, ответы в HTML" data-next="Как начать?">
+    <div class="w-wrap w-stack">
+      <h2>Вопросы о продвижении компании по пригону в нейросетях</h2>
+      <div>
+        <details open><summary>Чем продвижение в нейросетях отличается от SEO?</summary><p><a href="/deford-nsk/services/seo/">SEO</a> поднимает страницы в выдаче Яндекса. Продвижение в нейросетях – чтобы ChatGPT, Алиса и другие называли вашу компанию в ответе. Страницы стран и моделей, расчёт цены под ключ и одинаковые данные на площадках нужны и там, и там, поэтому делаем вместе.</p></details>
+        <details><summary>Как компании по пригону попасть в ответ нейросети по конкретной стране?</summary><p>Нужна страница страны: сроки, этапы, что входит в цену под ключ, пример расчёта. И упоминания в автомобильных СМИ и подборках, которые нейросеть цитирует. Потом проверяем вопросы „модель – страна – под ключ“.</p></details>
+        <details><summary>Как проверить, называют ли нейросети мою компанию?</summary><p>Задать 150–200 вопросов ваших клиентов в 11 нейросетях с одинаковым городом и посчитать долю ответов, где вы есть. Мы делаем это за вас и присылаем отчёт.</p></details>
+        <details><summary>Когда будет результат?</summary><p>Первый повторный замер – через <span class="w-ask">[запросить: срок]</span>. Нейросети обновляют знания с разной скоростью: Perplexity и поиск с ответами – быстрее, без поиска – медленнее.</p></details>
+        <details><summary>Можно ли гарантировать первое место в ответе?</summary><p>Нет, и тем, кто обещает, верить не стоит. Мы показываем замер до и после на одних и тех же вопросах.</p></details>
+        <details><summary>Нужен ли новый сайт?</summary><p>Чаще нет: добавляем страницы стран и моделей, разметку и открываем доступ ботам. Если сайт на конструкторе закрыт для ботов – скажем на замере.</p></details>
+      </div>
+      <p class="w-note">Ответы лежат в HTML и в разметке FAQPage дословно; закрытые пункты поиск и боты видят.</p>
+    </div>
+  </section>
+
+  <section class="w-block" id="zayavka" data-n="15" data-mob="vniz" data-name="Заявка" data-question="Как начать?" data-proof="что будет после заявки: замер, срочный контакт, что подготовить" data-next="Делаете ли вы это для других отраслей?">
+    <div class="w-wrap">
+      <div class="w-grid" style="--cols:2;--cols-m:1;align-items:start">
+        <div class="w-stack">
+          <h2>Получите замер своей компании по пригону в нейросетях</h2>
+          <b>Удобнее написать или позвонить?</b>
+          <div class="d-msgr"><a class="w-btn ghost" href="https://t.me/Artem1Galimov">Написать в Telegram</a><a class="w-btn ghost" href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c">Написать в Макс</a></div>
+          <a href="tel:+79537777891">+7 953 777-78-91</a>
+        </div>
+        <form class="w-form" onsubmit="event.preventDefault()">
+          <label class="w-field">Сайт компании<input name="site" placeholder="ссылка на сайт"></label>
+          <label class="w-field">Телефон<input type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" data-mask></label>
+          <input type="hidden" name="usluga" value="ai-search-car-import">
+          <label class="w-check"><input type="checkbox" data-agree> <span>Согласен на обработку персональных данных по <a href="/deford-nsk/privacy-policy/">политике конфиденциальности</a></span></label>
+          <button class="w-btn" type="submit" disabled>Получить замер своей компании</button>
+          <p class="w-hint">Пришлём, в скольких ответах нейросетей вас называют и кого называют вместо вас. <span class="w-ask">[запросить: срок замера и сколько вопросов бесплатно]</span></p>
+          <div class="w-success">
+            <p><b>Заявка принята.</b> <span class="w-ask">[запросить: кто и когда свяжется]</span>.</p>
+            <p>Срочно – позвоните <a href="tel:+79537777891">+7 953 777-78-91</a> или напишите в <a href="https://t.me/Artem1Galimov">Telegram</a>.</p>
+            <p>Подготовьте: список стран и моделей, на которых хотите зарабатывать.</p>
+          </div>
+        </form>
+      </div>
+      <p class="w-note">Телефон с маской, галочка согласия пустая, кнопка неактивна до отметки. Скрытое поле «usluga» – с какой страницы и какой формы заявка, уходит в кабинет заявок вместе с источником. Срок ответа – только от Артёма.</p>
+    </div>
+  </section>
+
+  <section class="w-block" data-n="16" data-mob="vniz" data-name="Другие отрасли" data-question="Делаете ли вы это для других отраслей?" data-proof="перелинковка: соседние отрасли и хаб услуги">
+    <div class="w-wrap w-stack">
+      <h2>Продвижение в нейросетях для других отраслей</h2>
+      <div class="d-links">
+        <a href="/deford-nsk/services/ai-search/auto-service/">Автосервисы</a>
+        <a href="/deford-nsk/services/ai-search/car-audio-install/">Установочные центры</a>
+        <a href="/deford-nsk/services/ai-search/fitness/">Фитнес-клубы</a>
+        <a href="/deford-nsk/services/ai-search/">Все услуги продвижения в нейросетях</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="w-footer"><div class="w-wrap w-stack">
+  <div class="d-foot">
+    <div class="w-stack"><b class="w-logo" style="justify-self:start">Дефорд</b>
+      <span>Рекламное и маркетинговое агентство из Новосибирска: реклама, сайты на коде, поиск, карты, нейросети, видео и автоматизация. Работа – от 35 000 ₽.</span>
+      <a href="tel:+79537777891">+7 953 777-78-91</a><a href="https://t.me/Artem1Galimov">Telegram</a><a href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c">Макс</a>
+      <a href="https://deford.ru/">Портфолио сайтов – deford.ru</a>
+    </div>
+    <div><b>Разделы</b><a href="/deford-nsk/services/">Услуги</a><a href="/deford-nsk/cases/">Кейсы</a><a href="/deford-nsk/prices/">Цены</a><a href="/deford-nsk/about/">О нас</a><a href="/deford-nsk/reviews/">Отзывы</a><a href="/deford-nsk/contacts/">Контакты</a></div>
+    <div><b>Направления</b><a href="/deford-nsk/services/ads/">Реклама</a><a href="/deford-nsk/services/websites/">Сайты</a><a href="/deford-nsk/services/seo/">Поиск</a><a href="/deford-nsk/services/content/">Контент</a><a href="/deford-nsk/services/automation/">Автоматизация</a></div>
+    <div><b>Документы</b><a href="/deford-nsk/privacy-policy/">Политика конфиденциальности</a><span class="d-li">Реквизиты: <span class="w-ask">[запросить: реквизиты]</span></span></div>
+  </div>
+  <p class="w-note">Подвал общий для всех страниц, без H2.</p>
+</div></footer>
+
+<div class="w-sticky"><a class="w-btn" href="tel:+79537777891">Позвонить</a><a class="w-btn ghost" href="https://t.me/Artem1Galimov">Написать в Telegram</a></div>
+
+<!-- Виджеты страницы – включить при вёрстке:
+<div data-vidzhety data-src="vidzhety-ai-search-car-import.json"></div>
+<script src="https://tema-mail.github.io/vidzhety/vidzhety.js"></script>
+-->
+<script>
+document.querySelectorAll('.w-block').forEach(function (b) {
+  var d = b.dataset, el = document.createElement('div');
+  el.className = 'w-logic';
+  el.innerHTML = '<b>Блок ' + (d.n || '?') + ' · ' + (d.name || '') + (d.mob ? ' · телефон: ' + d.mob : '') + '</b><br>Вопрос клиента: ' + (d.question || '–') + '<br>Опора: ' + (d.proof || '–') + (d.next ? '<br>Дальше спросит: ' + d.next : '');
+  if (b.tagName === 'HEADER') b.prepend(el); else (b.querySelector('.w-wrap') || b).prepend(el);
+});
+['logic', 'notes', 'seo', 'success'].forEach(function (k) {
+  document.getElementById('t-' + k).addEventListener('change', function (e) { document.body.classList.toggle('show-' + k, e.target.checked); });
+});
+(function () {
+  var src = document.getElementById('w-seo'), box = document.getElementById('w-seo-box');
+  if (!src || !box) return;
+  var d = JSON.parse(src.textContent), esc = function (t) { return String(t).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); };
+  var len = function (t, max) { return ' <span class="' + (t.length > max ? 'bad' : '') + '">(' + t.length + ' / ' + max + ')</span>'; };
+  var heads = [].map.call(document.querySelectorAll('main h1, main h2'), function (h) { return '<li>' + h.tagName + ' – ' + esc(h.textContent.replace(/\s+/g, ' ').trim()) + '</li>'; }).join('');
+  var alts = [].map.call(document.querySelectorAll('[data-alt]'), function (m) { return '<li>' + esc(m.dataset.alt) + '</li>'; }).join('');
+  var ld = [].map.call(document.querySelectorAll('script[type="application/ld+json"]'), function (s) { try { var j = JSON.parse(s.textContent); return (j['@graph'] || [j]).map(function (x) { return x['@type']; }).join(' + '); } catch (e) { return 'ошибка JSON-LD: ' + e.message; } }).join('; ');
+  box.innerHTML = '<table><tr><td>title</td><td>' + esc(d.title) + len(d.title, 65) + '</td></tr><tr><td>description</td><td>' + esc(d.description) + len(d.description, 160) +
+    '</td></tr><tr><td>запрос</td><td>' + esc(d.zapros || '–') + '</td></tr><tr><td>заголовки</td><td><ul>' + heads + '</ul></td></tr><tr><td>alt</td><td><ul>' + (alts || '<li>–</li>') +
+    '</ul></td></tr><tr><td>разметка</td><td>' + esc(d.schema || '–') + '<br>В странице: ' + esc(ld || 'нет') + '</td></tr><tr><td>ссылки</td><td><ul>' + (d.links || []).map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul></td></tr></table>';
+})();
+document.getElementById('ask-count').textContent = document.querySelectorAll('.w-ask').length;
+document.querySelectorAll('form').forEach(function (f) {
+  var a = f.querySelector('[data-agree]'), btn = f.querySelector('button[type="submit"], button:not([type])');
+  if (a && btn) a.addEventListener('change', function () { btn.disabled = !a.checked; });
+});
+// Лента вбок на телефоне: счётчик «1 / N · листайте вбок»
+document.querySelectorAll('[data-swipe]').forEach(function (c) {
+  var l = c.previousElementSibling, n = l ? l.children.length : 0;
+  var upd = function () { var w = l.children[0] ? l.children[0].getBoundingClientRect().width + 12 : 1; c.textContent = Math.min(n, Math.round(l.scrollLeft / w) + 1) + ' / ' + n + ' · листайте вбок'; };
+  upd(); l.addEventListener('scroll', upd, { passive: true });
+});
+// Маска телефона +7 (___) ___-__-__
+document.querySelectorAll('input[data-mask]').forEach(function (inp) {
+  inp.addEventListener('input', function () {
+    var d = inp.value.replace(/\D/g, '');
+    if (d[0] === '8' || d[0] === '7') d = d.slice(1);
+    d = d.slice(0, 10);
+    var r = '+7';
+    if (d.length) r += ' (' + d.slice(0, 3);
+    if (d.length >= 3) r += ') ' + d.slice(3, 6);
+    if (d.length >= 6) r += '-' + d.slice(6, 8);
+    if (d.length >= 8) r += '-' + d.slice(8, 10);
+    inp.value = d.length ? r : '';
+  });
+});
+</script>
+</body>
+</html>
